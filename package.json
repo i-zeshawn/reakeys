@@ -3,11 +3,11 @@
   "version": "1.2.9",
   "description": "React Hotkeys Hooks using MouseTrap",
   "scripts": {
-    "build": "rollup -c",
+    "build": "node init && rollup -c",
     "test": "jest --env=jsdom",
     "prettier": "prettier --loglevel warn --write 'src/**/*.{ts,tsx,js,jsx}'",
-    "start": "start-storybook -p 9009",
-    "build-storybook": "build-storybook",
+    "start": "node init && start-storybook -p 9009",
+    "build-storybook": "node init && build-storybook",
     "chromatic": "npx chromatic --project-token 7cu2w5t1r8a --auto-accept-changes"
   },
   "source": "src/index.ts",
